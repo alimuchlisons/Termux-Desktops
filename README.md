@@ -1,1 +1,1 @@
-# Linux in android: Termux x11 Desktops
+# Linux on android: Termux x11 Desktops
