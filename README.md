@@ -8,3 +8,6 @@ an application that can turn an Android device into a mini Linux system without 
 Step by step guide:
 1. Turn off battery saver / battery restriction for Termux and Termux-X11 apps
 2. Turn on developer options, then enable "Disable Child Process Restrictions" option
+
+# Termux Native
+Menjalankan linux secara langsung di dalam aplikasi Termux di Android menggunakan paket bawaan Termux (tanpa lapisan emulasi proot atau chroot) dan tanpa memerlukan akses root.
