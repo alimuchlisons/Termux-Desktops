@@ -11,3 +11,16 @@ Step by step guide:
 
 # Termux Native
 Run Linux directly within the Termux app on Android using Termux's native packages (without emulation layers like proot or chroot) and without requiring root access.
+
+    ''''
+    pkg update
+    pkg upgrade
+    pkg install tur-repo
+    pkg install x11-repo
+    pkg install termux-x11-nightly
+    pkg install pulseaudio
+    pkg install wget
+    pkg install git
+    termux-setup-storage
+
+    ''''
