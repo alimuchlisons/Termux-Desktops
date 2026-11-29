@@ -12,7 +12,7 @@ Settings before opening the app:
 # Termux Native
 Run Linux directly within the Termux app on Android using Termux's native packages (without emulation layers like proot or chroot) and without requiring root access.
 
-Open Termux and Run these list of commands
+Open Termux and run the following commands one by one
 
     pkg update
     pkg upgrade
@@ -23,4 +23,8 @@ Open Termux and Run these list of commands
     pkg install wget
     pkg install git
     termux-setup-storage
-    
+
+Install XFCE4
+
+    pkg install xfce4
+   
