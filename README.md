@@ -5,12 +5,14 @@ an application that can turn an Android device into a mini Linux system without 
 1. download and install termux from F-Droid https://f-droid.org/
 2. download and install termux x11 https://github.com/termux/termux-x11/releases
 
-Step by step guide:
+Settings before opening the app:
 1. Turn off battery saver / battery restriction for Termux and Termux-X11 apps
 2. Turn on developer options, then enable "Disable Child Process Restrictions" option
 
 # Termux Native
 Run Linux directly within the Termux app on Android using Termux's native packages (without emulation layers like proot or chroot) and without requiring root access.
+
+Open Termux and Run these list of commands
 
     pkg update
     pkg upgrade
