@@ -11,8 +11,10 @@ Settings before opening the app:
 
 # Termux Desktops
 1. [TERMUX NATIVE](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/README.md)
+  Run Linux directly within the Termux app on Android using Termux's native packages (without emulation layers like proot or chroot) and without requiring root access.
+2. [TERMUX PROOT]
+3. [TERMUX CHROOT]
 
-_____
 
 Credit to:
 
