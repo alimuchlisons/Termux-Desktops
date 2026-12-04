@@ -30,7 +30,7 @@ Copy the [launcher.handpone.sh](https://github.com/alimuchlisons/Termux-Desktops
 
 launch the termux native from termux and termux X11
 
-        n
+n
 
 4. Create shutdown shortcut
 
