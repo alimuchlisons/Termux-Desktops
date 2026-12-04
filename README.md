@@ -32,7 +32,7 @@ Create launcher script
 
     nano ~/space
 
-Copy the `launcher.handpone.sh` script for mobile use only, and the `launcher.monitor.sh` script for those who want to connect to a monitor with the appropriate DPI. Copy them from this repository, save them, and then run the following series of commands
+Copy the [launcher.handpone.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.handpone.sh) script for mobile use only, and the [launcher.monitor.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.monitor.sh) script for those who want to connect to a monitor with the appropriate DPI. Copy them from this repository, save them, and then run the following series of commands
 
     chmod +x space
     nano ~/.bashrc
