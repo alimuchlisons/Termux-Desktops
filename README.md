@@ -29,4 +29,5 @@ Install XFCE4
     pkg install xfce4
    
 Credit to:
-- [byfebian]{https://github.com/byfebian} and 
+
+    [byfebian]{https://github.com/byfebian} and
