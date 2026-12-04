@@ -28,6 +28,30 @@ Install XFCE4
 
     pkg install xfce4
    
+Create launcher script
+
+    nano ~/space
+
+Copy the `launcher.handpone.sh` script for mobile use only, and the `launcher.monitor.sh` script for those who want to connect to a monitor with the appropriate DPI. Copy them from this repository, save them, and then run the following series of commands
+
+    chmod +x space
+    nano ~/.bashrc
+    alias n="~/space"
+    source ~/.bashrc
+
+launch the termux native from termux and termux X11
+
+    n
+
+Create shutdown shortcut
+
+    cd ~/Desktop
+    nano shutdown.desktop
+
+    # Paste shutdown.shortcut command from this repo, and save
+
+_____
+
 Credit to:
 
 - [byfebian](https://github.com/byfebian) and [LinuxDroidMaster](https://github.com/LinuxDroidMaster) to create an amazing project.
