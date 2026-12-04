@@ -19,18 +19,18 @@ Run Linux directly within the Termux app on Android using Termux's native packag
    
 3. Create launcher script
 
-        nano ~/space
+       nano ~/space
 
-Copy the [launcher.handpone.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.handpone.sh) script for mobile use only, and the [launcher.monitor.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.monitor.sh) script for those who want to connect to a monitor with the appropriate DPI. Copy them from this repository, save them, and then run the following series of commands
+   Copy the [launcher.handpone.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.handpone.sh) script for mobile use only, and the [launcher.monitor.sh](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/launcher.monitor.sh) script for those who want to connect to a monitor with the appropriate DPI. Copy them from this repository, save them, and then run the following series of commands
 
-        chmod +x space
-        nano ~/.bashrc
-        alias n="~/space"
-        source ~/.bashrc
+       chmod +x space
+       nano ~/.bashrc
+       alias n="~/space"
+       source ~/.bashrc
 
-launch the termux native from termux and termux X11
+   launch the termux native from termux and termux X11
 
-n
+       n
 
 4. Create shutdown shortcut
 
