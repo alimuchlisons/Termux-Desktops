@@ -47,8 +47,7 @@ Create shutdown shortcut
 
     cd ~/Desktop
     nano shutdown.desktop
-
-    # Paste shutdown.shortcut command from this repo, and save
+Paste [shutdown.desktop](https://github.com/alimuchlisons/Termux-Desktops/blob/main/Documentation/Termux%20Native/shutdown.desktop) command from this repo, and save
 
 _____
 
