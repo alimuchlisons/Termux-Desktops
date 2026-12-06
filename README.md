@@ -1,4 +1,4 @@
-# Linux on android: Termux Desktops
+# Linux on Android: Termux for Desktop Computers
 an application that can turn an Android device into a mini Linux system without requiring root access.
 
 # Download
